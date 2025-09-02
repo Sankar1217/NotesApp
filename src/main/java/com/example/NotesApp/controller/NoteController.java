@@ -19,7 +19,7 @@ import com.example.NotesApp.service.NoteService;
 
 @RestController
 @RequestMapping("/api/notes")
-@CrossOrigin(origins = "*") // allow React frontend
+@CrossOrigin(origins = "https://notesfrontend-ngbm.onrender.com") 
 public class NoteController {
 
     private final NoteService noteService;
