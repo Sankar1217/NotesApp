@@ -70,6 +70,13 @@ release.properties
 dependency-reduced-pom.xml
 
 # -----------------------------
+# Docker
+# -----------------------------
+# Ignore Docker build artifacts (optional)
+docker-compose.override.yml
+*.dockerignore
+
+# -----------------------------
 # OS / System files
 # -----------------------------
 .DS_Store
